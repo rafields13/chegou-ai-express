@@ -1,0 +1,29 @@
+{
+    "name": "chegou-ai",
+    "version": "1.0.0",
+    "description": "Package Management App made with Node.js",
+    "keywords": [
+        "node.js",
+        "javascript",
+        "messaging",
+        "express",
+        "server"
+    ],
+    "repository": {
+        "type": "git",
+        "url": "chegou-ai"
+    },
+    "license": "MIT",
+    "author": "rafields13",
+    "type": "module",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "dependencies": {
+        "dotenv": "^17.3.1",
+        "express": "^5.2.1",
+        "knex": "^3.1.0",
+        "pg": "^8.18.0"
+    }
+}
